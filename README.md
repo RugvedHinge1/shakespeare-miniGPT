@@ -44,33 +44,6 @@ This repository contains an interactive step-by-step development of a multi-laye
 
 ---
 
-## 🚀 How to Run
-
-### 1. Installation
-To run the notebook, you need PyTorch and Jupyter installed. You can install PyTorch according to your system specs:
-
-```bash
-# CPU / Standard installation
-pip install torch jupyter
-
-# GPU-accelerated (CUDA 12.1)
-pip install torch --index-url https://download.pytorch.org/whl/cu121
-```
-
-### 2. Download the Dataset
-You need to place `input.txt` (Shakespeare dataset) in the project directory. You can download it using Python or curl:
-```bash
-curl -O https://raw.githubusercontent.com/karpathy/char-rnn/master/data/tinyshakespeare/input.txt
-```
-
-### 3. Open the Notebook
-Launch Jupyter Notebook and run the cells in order:
-```bash
-jupyter notebook "shakespeare miniGPT.ipynb"
-```
-
----
-
 ## 📊 Model Hyperparameters
 
 * `batch_size = 16` (Number of independent sequences processed in parallel)
