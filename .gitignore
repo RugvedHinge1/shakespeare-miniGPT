@@ -1,1 +1,13 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
 
+# IPYNB checkpoints
+.ipynb_checkpoints/
+
+# Dataset
+input.txt
+
+# Do not track python script as requested by user
+shakespeare.py
